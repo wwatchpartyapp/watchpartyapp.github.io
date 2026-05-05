@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WatchParty — Comparte lo que ves</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0f0e0d;
+      color: #f5f0eb;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 64px 24px 48px;
+      background: linear-gradient(180deg, #1a1714 0%, #0f0e0d 100%);
+    }
+
+    .logo {
+      width: 96px;
+      height: 96px;
+      background: #c97d4e;
+      border-radius: 22px;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #f5f0eb;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      font-size: 16px;
+      color: #8a7e74;
+      margin-bottom: 32px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #c97d4e;
+      color: white;
+      padding: 12px 28px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    section {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    h2 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      color: #f5f0eb;
+    }
+
+    p {
+      font-size: 15px;
+      color: #a09890;
+      margin-bottom: 12px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .feature {
+      background: #1a1714;
+      border: 1px solid #2a2520;
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .feature-icon {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .feature h3 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #f5f0eb;
+      margin-bottom: 4px;
+    }
+
+    .feature p {
+      font-size: 12px;
+      color: #8a7e74;
+      margin: 0;
+    }
+
+    .premium {
+      background: #1a1714;
+      border: 1px solid #c97d4e;
+      border-radius: 16px;
+      padding: 28px;
+      text-align: center;
+      margin-top: 48px;
+    }
+
+    .premium h2 { color: #c97d4e; }
+
+    .price {
+      font-size: 32px;
+      font-weight: 700;
+      color: #f5f0eb;
+      margin: 12px 0 4px;
+    }
+
+    .price span {
+      font-size: 16px;
+      color: #8a7e74;
+      font-weight: 400;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #2a2520;
+      margin: 48px 0;
+    }
+
+    .privacy h2 { margin-bottom: 20px; }
+
+    .privacy h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #f5f0eb;
+      margin: 24px 0 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid #2a2520;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: #8a7e74;
+    }
+
+    footer a {
+      color: #c97d4e;
+      text-decoration: none;
+    }
+
+    @media (max-width: 480px) {
+      .features { grid-template-columns: 1fr; }
+      h1 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🎬</div>
+    <h1>WatchParty</h1>
+    <p class="tagline">Comparte películas y series con tus grupos</p>
+    <a class="badge" href="https://apps.apple.com/app/watchparty" target="_blank">
+      Disponible en App Store
+    </a>
+  </header>
+
+  <section>
+    <h2>¿Qué es WatchParty?</h2>
+    <p>WatchParty es la app para quienes disfrutan ver películas y series en compañía. Crea grupos con amigos y familia, comparte recomendaciones, vota por lo que ver y descubre títulos basados en tus géneros y plataformas favoritas.</p>
+
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">👥</div>
+        <h3>Grupos</h3>
+        <p>Crea grupos y comparte recomendaciones con quienes quieras.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">⭐</div>
+        <h3>Recomendaciones</h3>
+        <p>Vota y comenta los títulos que recomienda tu grupo.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">✨</div>
+        <h3>Para ti</h3>
+        <p>Descubre títulos según tus géneros y plataformas favoritas.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🎲</div>
+        <h3>Sorpréndeme</h3>
+        <p>Deja que la app elija algo para ver esta noche.</p>
+      </div>
+    </div>
+
+    <div class="premium">
+      <h2>Plan Premium</h2>
+      <div class="price">$2.99 <span>/ mes</span></div>
+      <p>Grupos ilimitados · Watchlists compartidas · Recomendaciones con IA (próximamente)</p>
+    </div>
+  </section>
+
+  <section class="privacy">
+    <hr class="divider">
+    <h2>Política de Privacidad</h2>
+    <p>Última actualización: Mayo 2026</p>
+
+    <h3>Información que recopilamos</h3>
+    <p>Recopilamos información que nos proporcionas directamente, como nombre, correo electrónico y foto de perfil al crear tu cuenta. También recopilamos información sobre tu uso de la app, como los títulos que agregas a tu watchlist y las recomendaciones que realizas.</p>
+
+    <h3>Cómo usamos tu información</h3>
+    <p>Usamos tu información para proporcionar y mejorar el servicio, personalizar tus recomendaciones, y permitir que los miembros de tus grupos vean tus recomendaciones y watchlist compartida.</p>
+
+    <h3>Compartir información</h3>
+    <p>No vendemos tu información personal a terceros. Tu información es visible para los miembros de los grupos a los que perteneces, según las funciones que uses.</p>
+
+    <h3>Servicios de terceros</h3>
+    <p>Usamos Firebase (Google) para autenticación y almacenamiento de datos, RevenueCat para gestión de suscripciones, y TMDB para información de películas y series.</p>
+
+    <h3>Seguridad</h3>
+    <p>Implementamos medidas de seguridad para proteger tu información. Sin embargo, ningún método de transmisión por Internet es 100% seguro.</p>
+
+    <h3>Contacto</h3>
+    <p>Si tienes preguntas sobre esta política de privacidad, contáctanos en <a href="mailto:wwatchpartyapp@gmail.com" style="color:#c97d4e">wwatchpartyapp@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 WatchParty · <a href="mailto:wwatchpartyapp@gmail.com">wwatchpartyapp@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
